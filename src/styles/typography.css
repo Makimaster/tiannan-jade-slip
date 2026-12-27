@@ -1,0 +1,20 @@
+/* ===== Typography ===== */
+/* Google Fonts loaded via <link> in index.html for faster loading */
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+p {
+  font-family: var(--font-body);
+  line-height: 1.8;
+}
+
+/* 竖排文字（装饰用） */
+.vertical-text {
+  writing-mode: vertical-rl;
+  font-family: var(--font-display);
+  letter-spacing: 0.15em;
+}
